@@ -1,0 +1,15 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "A comprehensive cloud-native microservices-based Forex Card Management System built with MERN stack, PostgreSQL, and Redis. Features real-time exchange rates, fraud detection, reporting, and alert systems with cloud database integration.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "lucide-react": "^0.542.0"
+  }
+}
